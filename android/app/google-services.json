@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44308178154",
+    "project_id": "com-jale-chat",
+    "storage_bucket": "com-jale-chat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44308178154:android:1706ad0a3d720d7296e393",
+        "android_client_info": {
+          "package_name": "com.example.projeto_chat_batepapo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSYmPD892B_vJE-Ht5kFH7kuTEKkULb18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
